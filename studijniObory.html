@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body{
+            background-color: #f8f9fa;
+        }
+
+        .hero{
+            background: #212529;
+            color: white;
+            text-align: center;
+            padding: 120px 20px;
+        }
+
+        .obory{
+            padding: 80px 0;
+        }
+
+        .card:hover{
+            transform: translateY(-5px);
+        }
+
+        footer{
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Škola Baltaci</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Domů</a></li>
+                    <li class="nav-item"><a class="nav-link" href="studijniObory.html">Studijní obory</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dokumentace.html">Dokumentace</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1 class="display-4">Studijní obory</h1>
+        <p class="lead">Naše škola vám nabízí hned 3 obory zaměřené na praxi i další studium.</p>
+    </section>
+
+    <section class="obory">
+        <div class="container">
+            <h2 class="text-center mb-5">Vyberte si svůj obor</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h4 class="card-title">Lyceum</h4>
+                            <p class="card-text">
+                                Lyceum je studijní obor zaměřený na všeobecné vzdělání a přípravu
+                                na další studium na vysoké škole. Studenti se během studia věnují
+                                předmětům jako matematika, cizí jazyky, společenské vědy nebo
+                                základy přírodních věd.
+                            </p>
+                            <p>
+                                Cílem obory je rozvíjet logické myšlení, schopnost samostatné práce
+                                a připravit studenty na další studium.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h4 class="card-title">Informační technologie</h4>
+                            <p class="card-text">
+                                Obor informační technologie je zaměřený na práci s počítači,
+                                programování a správu počítačových sítí. Studenti se učí
+                                vytvářet webové stránky, pracovat s databázemi a získají
+                                základy programování.
+                            </p>
+                            <p>
+                                Velký důraz je kladen na praktickou výuku a práci na projektech,
+                                které pomáhají studentům získat zkušenosti využitelné v praxi.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h4 class="card-title">Kuchař - číšník</h4>
+                            <p class="card-text">
+                                Tento obor je zaměřen na gastronomii a práci v restauracích
+                                nebo hotelích. Studenti se učí připravovat různé druhy jídel
+                                a zároveň získávají dovednosti potřebné pro obsluhu hostů.
+                            </p>
+                            <p>
+                                Součástí studia je také odborný výcvik, kde studenti získávají
+                                zkušenosti z reálného provozu v gastronomii.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center p-4">
+        <p class="mb-0">© 2026 Střední škola Baltaci</p>
+    </footer>
+
+    <br>
+    
+    <section id="kontakt" class="kontakt text-center">
+        <div class="container">
+            <h2 class="mb-4">Kontakt</h2>
+
+            <p><strong>Email: </strong>skola@skolabaltaci.cz</p>
+            <p><strong>Telefon: </strong>+420 602 771 200</p>
+            <p><strong>Adresa: </strong>Dřevnická 1788, 760 01 Zlín</p>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
